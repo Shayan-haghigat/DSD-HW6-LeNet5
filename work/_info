@@ -1,0 +1,66 @@
+m255
+K4
+z2
+!s11f vlog 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/TUF/Desktop/G26-HW6
+T_opt
+Z1 !s110 1797514820
+V9YL?44Dm`HlAi@V3KRA:M3
+04 6 4 work g26_tb fast 0
+=1-3c0af31027e1-6b23e644-18a-840
+o-quiet -auto_acc_if_foreign -work work
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2020.4;71
+vg26_conv
+R1
+!i10b 1
+!s100 l2k59AWBn9il`6>6EZ[dT2
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I@oDHQII`cC8AQ;8DJX@B_3
+R0
+w1797498562
+8g26_conv.v
+Fg26_conv.v
+!i122 0
+L0 4 355
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2020.4;71
+r1
+!s85 0
+31
+Z6 !s108 1797514820.000000
+!s107 g26_conv.v|
+!s90 -reportprogress|300|g26_conv.v|
+!i113 0
+Z7 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vg26_tb
+R1
+!i10b 1
+!s100 H8h<d<]ZciMo``CTmG7ng3
+R3
+I[2KJZUNm9Ubn13MeVckE31
+R0
+w1797513820
+8g26_tb.v
+Fg26_tb.v
+!i122 1
+L0 2 40
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 g26_tb.v|
+!s90 -reportprogress|300|g26_tb.v|
+!i113 0
+R7
+R2
